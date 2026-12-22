@@ -3,14 +3,14 @@
 Code and data for the paper *Deterministic Fault-Parallel SAT-Based ATPG via Conflict Budgets
 and Ordered Commits* (A. Kumar, B. P. Nand, J. T. Tudu, IIT Tirupati).
 
+**Download:** all code, benchmarks, and raw results are in release
+[v1.0](https://github.com/kramartya/detsat-atpg/releases/tag/v1.0) as `detsat-atpg-v1.zip`.
+Unzip it and run the commands below from the `detsat-atpg` folder.
+
 DetSAT-ATPG stops every SAT call after a fixed number of conflicts and commits results in
 fault-list order, so its test set is the same for every thread count, schedule, and machine.
 This repository holds the engine, the benchmarks, every runner, all raw results, and the
 analysis scripts behind each table and figure.
-
-**Download:** all code, benchmarks, and raw results are in release
-[v1.0](https://github.com/kramartya/detsat-atpg/releases/tag/v1.0) as `detsat-atpg-v1.zip`.
-Unzip it and run the commands below from the `detsat-atpg` folder.
 
 ## Quick check (about 4 minutes)
 
@@ -67,13 +67,10 @@ Timing numbers depend on the machine; test sets and fault classes do not. The `h
 every result row names the machine (see `REPRODUCE.md`). Three log files had local paths
 replaced by `./` for this release; their checksums in `MANIFEST.sha256` were updated.
 
-## Third-party code and data
-
-- `engine/` is based on Atalanta (H. K. Lee and D. S. Ha, Virginia Tech). **[License: to be confirmed by the authors.]**
-- `engine/third_party/cadical/`: CaDiCaL 3.1.0, MIT license (see its `LICENSE`).
-- `benchmarks/`: ISCAS'85, ISCAS'89, ITC'99, EPFL combinational suite, and the Ibex RISC-V core
-  (lowRISC, Apache 2.0) synthesized with sv2v and Yosys; each belongs to its original authors.
-
 ## License
 
-**[To be chosen by the authors, e.g. MIT, for the files written for this project.]**
+See `LICENSE`. In short: the engine is based on ATALANTA (Virginia Tech, 1991) and, like
+ATALANTA, is for research use only; commercial use needs the written permission of
+ATALANTA's authors. CaDiCaL is MIT. Our scripts are MIT, and our result data are CC BY 4.0.
+The benchmark circuits belong to their original authors; the Ibex netlist is derived from
+lowRISC's Ibex core (Apache 2.0), synthesized with sv2v and Yosys.
