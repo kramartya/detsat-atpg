@@ -8,6 +8,10 @@ fault-list order, so its test set is the same for every thread count, schedule, 
 This repository holds the engine, the benchmarks, every runner, all raw results, and the
 analysis scripts behind each table and figure.
 
+**Download:** all code, benchmarks, and raw results are in release
+[v1.0](https://github.com/kramartya/detsat-atpg/releases/tag/v1.0) as `detsat-atpg-v1.zip`.
+Unzip it and run the commands below from the `detsat-atpg` folder.
+
 ## Quick check (about 4 minutes)
 
 Requirements: Linux with glibc, GNU make, g++ with OpenMP, python3, `taskset` (util-linux).
