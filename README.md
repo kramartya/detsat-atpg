@@ -4,7 +4,7 @@ Code and data for the paper *Deterministic Fault-Parallel SAT-Based ATPG via Con
 and Ordered Commits* (A. Kumar, B. P. Nand, J. T. Tudu, IIT Tirupati).
 
 **Download:** all code, benchmarks, and raw results are in release
-[v1.1](https://github.com/kramartya/detsat-atpg/releases/tag/v1.1) as `detsat-atpg-v1.zip`.
+[v1.1](https://github.com/kramartya/detsat-atpg/releases/tag/v1.1) as `detsat-atpg-v1.1.zip`.
 Unzip it and run the commands below from the `detsat-atpg` folder.
 
 DetSAT-ATPG stops every SAT call after a fixed number of conflicts and commits results in
