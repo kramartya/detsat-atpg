@@ -1,0 +1,44 @@
+This repository has four parts under different terms.
+
+1. engine/ (except engine/third_party/)
+   Based on ATALANTA, Copyright (C) 1991 Virginia Polytechnic Institute & State
+   University, written by H. K. Lee under the supervision of D. S. Ha. ATALANTA is
+   released for research use only; it, or any derivative of it, may not be used for
+   any commercial product without the written permission of its authors. The
+   original notice is kept in each source file. Our changes to these files (the SAT
+   phase, parallel engine, and instrumentation) are released under the same terms.
+
+2. engine/third_party/cadical/
+   CaDiCaL, MIT License; see engine/third_party/cadical/LICENSE.
+
+3. scripts/ and results/
+   Copyright (c) 2026 Amartya Kumar, Bonthu Purna Nand, and Jaynarayan T Tudu.
+   Scripts: MIT License (below). Result data: Creative Commons Attribution 4.0
+   (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/).
+
+4. benchmarks/
+   ISCAS'85, ISCAS'89, ITC'99, and the EPFL suite belong to their original authors
+   and are included for research use. benchmarks/opentitan/ibex_ot_C.bench is
+   derived from the Ibex RISC-V core (lowRISC, Apache License 2.0).
+
+-------------------------------------------------------------------------------
+MIT License (applies to scripts/)
+
+Copyright (c) 2026 Amartya Kumar, Bonthu Purna Nand, and Jaynarayan T Tudu
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN
+AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
